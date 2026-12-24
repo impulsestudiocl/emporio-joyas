@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emporio Joyas: argollas y anillos hechos a mano en Ñuñoa</title>
+<meta name="description" content="Joyeros desde 1980. Arma tus argollas de oro o platino, prueba el grabado y pide cita en el taller. Pedro de Valdivia 3474, local 63 B, Ñuñoa.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#24040a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Emporio Joyas, argollas hechas a mano en Ñuñoa">
+<meta property="og:description" content="Elige el metal y la forma, escribe el grabado y míralo dentro de la argolla.">
+<meta property="og:image" content="https://impulsestudiocl.github.io/emporio-joyas/img/compartir.jpg">
+<meta property="og:url" content="https://impulsestudiocl.github.io/emporio-joyas/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/smythe.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/media-amarillo.webp" as="image">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-metal="amarillo">
+<a class="saltar" href="#cita">Ir a pedir cita</a>
+<p class="propuesta">Propuesta de rediseño de <a href="https://impulsestudio.cl">Impulse Studio</a>. No es el sitio oficial.</p>
+
+<header class="barra">
+  <a class="logo" href="#inicio" aria-label="Emporio Joyas, volver al inicio"></a>
+  <nav aria-label="Principal"><a href="#metal">Metales</a><a href="#compromiso">Compromiso</a><a href="#taller">Taller</a><a href="#arreglos">Arreglos</a></nav>
+  <a class="boton" href="#cita">Pedir cita</a>
+</header>
+
+<main>
+<section class="inicio" id="inicio" aria-labelledby="titulo">
+  <div class="escena" aria-hidden="true"><div class="lienzo"><img src="img/media-amarillo.webp" alt="" width="2000" height="1125" fetchpriority="high"><canvas></canvas></div></div>
+  <div class="mesa">
+    <h1 id="titulo">Argollas hechas a mano en Ñuñoa</h1>
+    <form class="arma" onsubmit="return false">
+      <fieldset class="formas"><legend>Forma</legend>
+        <label><input type="radio" name="forma" value="media" checked><span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 18V14C8 7 14 4 20 4s12 3 16 10v4z"/></svg>Media caña</span></label>
+        <label><input type="radio" name="forma" value="inglesa"><span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 12c0-5 3-6 16-6s16 1 16 6-3 6-16 6-16-1-16-6z"/></svg>Inglesa</span></label>
+        <label><input type="radio" name="forma" value="bicolor"><span><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 6h9v12H4zM27 6h9v12h-9z"/><path d="M15 6h10v12H15z" opacity=".5"/></svg>Bicolor</span></label>
+      </fieldset>
+      <fieldset class="metales"><legend>Metal</legend>
+        <label><input type="radio" name="metal" value="amarillo" checked><span><i style="--m:linear-gradient(135deg,#fff0c0,#e2b04c 38%,#9c6a1c 62%,#f6d98c)"></i><b>Oro amarillo</b></span></label>
+        <label><input type="radio" name="metal" value="rosado"><span><i style="--m:linear-gradient(135deg,#ffe6d8,#dd9d7d 38%,#96573f 62%,#f5c9b2)"></i><b>Oro rosado</b></span></label>
+        <label class="solo-uno"><input type="radio" name="metal" value="blanco"><span><i style="--m:linear-gradient(135deg,#fff,#cfd1d4 38%,#85888d 62%,#f4f5f6)"></i><b>Oro blanco</b></span></label>
+        <label class="solo-uno"><input type="radio" name="metal" value="platino"><span><i style="--m:linear-gradient(135deg,#f4f2ef,#a9a6a1 38%,#66635f 62%,#d8d5d0)"></i><b>Platino</b></span></label>
+      </fieldset>
+      <div class="graba">
+        <label>Grabado por dentro<input type="text" name="grabado" maxlength="30" value="Sofía y Martín 2027" autocomplete="off" spellcheck="false" enterkeyhint="done"></label>
+        <fieldset class="letra"><legend class="oculto">Tipo de letra del grabado</legend>
+          <label><input type="radio" name="letra" value="cursiva" checked><span class="cursiva">Cursiva</span></label>
+          <label><input type="radio" name="letra" value="recta"><span>Recta</span></label>
+        </fieldset>
+      </div>
+    </form>
+    <p class="precio" aria-live="polite"><strong data-precio>Par desde $249.900</strong><span>El valor final depende del metal, el ancho y la talla. Grabado láser desde $15.000.</span></p>
+    <p><a class="boton claro" href="#cita" data-llevar>Pedir cita con este diseño</a></p>
+  </div>
+</section>
+
+<section class="metal" id="metal" aria-labelledby="h-metal">
+  <div class="ancho">
+    <h2 id="h-metal" data-metal-titulo>Qué lleva el oro amarillo</h2>
+    <div class="liga" aria-live="polite"></div>
+    <p class="liga-nota" data-metal-nota></p>
+    <p class="sin">Todas sus ligas van sin <s>níquel</s> <s>cobalto</s> <s>cadmio</s> <s>antimonio</s> <s>zinc</s></p>
+  </div>
+</section>
+
+<section class="compromiso" id="compromiso" aria-labelledby="h-compromiso">
+  <div class="piedra"><img src="img/sol-amarillo.webp" alt="Anillo solitario con diamante talla brillante, imagen referencial en 3D" loading="lazy" width="1200" height="1200" data-solitario></div>
+  <div class="texto">
+    <h2 id="h-compromiso">Para pedirle matrimonio</h2>
+    <p>Diamantes con origen trazable y libres de conflicto. Si lo prefieres, también consiguen diamantes de origen sustentable.</p>
+    <ul class="valores">
+      <li><span>Solitario Se19</span><span>$580.000</span></li>
+      <li><span>Diseño 18</span><span>$640.000</span></li>
+      <li><span>Belle 36</span><span>$645.000</span></li>
+      <li><span>Gallery</span><span>$790.000</span></li>
+      <li><span>Carissa C29</span><span>$840.000</span></li>
+      <li><span>Tresillo pavé</span><span>$1.200.000</span></li>
+    </ul>
+    <p class="chica">Precios de partida publicados por el taller.</p>
+    <p><a class="boton claro" href="#cita" data-motivo="Anillo de compromiso">Pedir cita por un anillo</a></p>
+  </div>
+</section>
+
+<section class="taller" id="taller" aria-labelledby="h-taller">
+  <div class="ancho">
+    <div class="taller-foto"><img src="img/taller.webp" alt="Joyero soldando un anillo al rojo con soplete" loading="lazy" width="1500" height="900"></div>
+    <div class="taller-texto">
+      <h2 id="h-taller">Joyeros desde 1980</h2>
+      <p>Una tradición de familia con taller propio. Cada pieza se hace a pedido, con metal nuevo, y se diseña delante de ti.</p>
+      <ol>
+        <li><b>Cita</b><span>Atienden solo con hora. Llevas tu idea, una foto o un dibujo.</span></li>
+        <li><b>Diseño</b><span>Lo definen contigo ahí mismo. Se encarga con la mitad del valor.</span></li>
+        <li><b>Taller</b><span>De 7 a 15 días según la complejidad de la pieza.</span></li>
+        <li><b>Entrega</b><span>Con cuño, certificado numerado y garantía indefinida por el oro de 18 quilates. El primer ajuste de talla es gratis dentro de 15 días.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="arreglos" id="arreglos" aria-labelledby="h-arreglos">
+  <div class="ancho">
+    <h2 id="h-arreglos">¿Cuánto cuesta arreglarla?</h2>
+    <div class="de" role="tablist" aria-label="Metal de la joya">
+      <button role="tab" aria-selected="false" data-de="plata">Plata</button><button role="tab" aria-selected="true" data-de="oro">Oro amarillo o rosado</button><button role="tab" aria-selected="false" data-de="blanco">Oro blanco o platino</button>
+    </div>
+    <ul class="valores tabla" aria-live="polite"></ul>
+    <p class="chica">Precios de partida publicados por el taller. Oro amarillo y plata incluyen mantención en soldaduras y cambios de talla; oro blanco y platino, además, rodio.</p>
+    <div class="tasar">
+      <h3>También tasan, y no compran joyas</h3>
+      <p>Por eso su informe es independiente: sirve para herencias, seguros, aduana y notarías. La revisión se hace frente a ti, toma de 35 a 60 minutos por pieza y se cobra por pieza, no por su valor.</p>
+      <p><a class="boton linea" href="#cita" data-motivo="Tasación">Pedir hora para tasar</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cita" id="cita" aria-labelledby="h-cita">
+  <div class="ancho">
+    <form id="f" novalidate>
+      <h2 id="h-cita">Pide tu cita</h2>
+      <p>Lunes a viernes de 11:00 a 19:30, solo con hora confirmada.</p>
+      <div class="campos">
+        <label class="todo">¿Qué necesitas?<select name="motivo"><option>Argollas</option><option>Anillo de compromiso</option><option>Arreglo de una joya</option><option>Tasación</option><option>Otro diseño a pedido</option></select></label>
+        <label>Día que te acomoda<input type="date" name="dia"></label>
+        <label>Hora<select name="hora"></select></label>
+        <label class="todo">Tu nombre<input type="text" name="nombre" autocomplete="name" maxlength="60"></label>
+        <label class="todo">Algo más (opcional)<textarea name="nota" rows="2" maxlength="300"></textarea></label>
+      </div>
+      <p class="aviso" role="alert"></p>
+      <button class="boton" type="submit">Enviar por WhatsApp</button>
+    </form>
+    <div class="lado">
+      <div class="mensaje"><h3>Tu mensaje</h3><p data-mensaje></p></div>
+      <div class="donde">
+        <h3>Dónde están</h3>
+        <p>Av. Pedro de Valdivia 3474, local 63 B, Ñuñoa. Último piso del Caracol Ñuñoa Centro, con ascensor. Metro Ñuñoa, líneas 3 y 6.</p>
+        <p class="acc"><a class="boton linea" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Emporio+Joyas+Pedro+de+Valdivia+3474+%C3%91u%C3%B1oa">Cómo llegar</a><a class="boton linea" href="tel:+56222691585">2 2269 1585</a></p>
+        <p class="chica">4,7 en Google, con 19 opiniones</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <span class="logo" role="img" aria-label="Emporio Joyas"></span>
+    <p><a href="https://wa.me/56998409273" target="_blank" rel="noopener">WhatsApp +56 9 9840 9273</a><a href="mailto:emporiojoyas@emporiojoyas.cl">emporiojoyas@emporiojoyas.cl</a><a href="https://www.instagram.com/emporiojoyas/" target="_blank" rel="noopener">Instagram</a></p>
+    <p class="chica">Página de muestra hecha por <a href="https://impulsestudio.cl">Impulse Studio</a>. Datos, precios y foto del taller: emporiojoyas.cl. Valoración: Google Maps, diciembre de 2026. Las argollas y el anillo son imágenes 3D referenciales, no piezas del catálogo.</p>
+  </div>
+</footer>
+
+<nav class="abajo" aria-label="Accesos rápidos"><a href="#inicio">Argollas</a><a class="fuerte" href="#cita">Pedir cita</a><a href="#arreglos">Arreglos</a></nav>
+<script src="js/grilla.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
