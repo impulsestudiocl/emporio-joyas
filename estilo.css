@@ -82,8 +82,8 @@ ul,ol{list-style:none;padding:0}fieldset{border:0;padding:0;min-width:0}
 .p1{background:linear-gradient(100deg,#8f9398,#eceef0 30%,#b7babf 60%,#f7f8f8)}[data-metal=rosado] .p1{background:linear-gradient(100deg,#8a4427,#e3a382 30%,#b5694a 60%,#f0bfa6)}
 .p1 strong{font-size:clamp(2.2rem,4.4vw,4.2rem)}
 .liga-nota{margin-top:16px;font-size:1.2rem}
-.sin{margin-top:clamp(30px,4vw,54px);padding-top:26px;border-top:6px double var(--granate);font:400 clamp(1.7rem,3.3vw,3rem)/1.15 Smythe,sans-serif}
-.sin s{color:var(--granate);text-decoration-thickness:3px;margin-right:.35em}
+.sin{margin-top:clamp(30px,4vw,54px);padding-top:26px;border-top:6px double var(--granate);font:400 clamp(1.7rem,3.3vw,3rem)/1.35 Smythe,sans-serif}
+.sin s{color:var(--granate);text-decoration-thickness:.06em;margin-right:.35em}
 
 /* compromiso */
 .compromiso{display:grid;grid-template-columns:1fr 1fr;background:#1b0307;color:#f4f0ec}
@@ -133,7 +133,7 @@ ul,ol{list-style:none;padding:0}fieldset{border:0;padding:0;min-width:0}
 .pie{background:var(--hondo);color:#e5ddd8;padding-block:54px}
 .pie .logo{width:min(78vw,430px)}
 .pie p{margin-top:16px;max-width:84ch}.pie p>a{display:inline-flex;align-items:center;min-height:44px;margin-right:26px}.pie .chica{color:#bfb1ab}.pie .chica a{display:inline;margin:0}
-.abajo{display:none}
+.abajo{display:none;background:var(--hondo);color:#fff}
 
 @media (max-width:1080px){.inicio .mesa{width:min(480px,48vw)}.metales b{font-size:.92rem}.barra nav a:nth-child(1),.barra nav a:nth-child(3){display:none}}
 @media (min-width:861px) and (max-height:800px){.inicio{min-height:max(530px,calc(100svh - 109px))}.mesa{padding-block:16px}.inicio h1{font-size:clamp(2.6rem,4.2vw,3.5rem);margin-bottom:10px}.arma{gap:9px}.arma legend{margin-bottom:4px}.formas span{flex-direction:row;justify-content:center;gap:9px;min-height:46px;padding:6px}.formas svg{width:30px}.metales i{height:24px}.precio{margin:12px 0}.precio span{display:none}}
@@ -157,7 +157,7 @@ html{scroll-padding-top:70px}body{padding-bottom:calc(58px + env(safe-area-inset
 .liga{flex-direction:column}.parte{min-height:0!important;flex:none}.p0{height:230px}.p1{height:120px}
 .taller li{grid-template-columns:2.4rem minmax(0,1fr)}.taller li span{grid-column:2}
 .de{flex-direction:column}.compromiso .boton,.tasar .boton{width:100%}.acc .boton{flex:1}
-.abajo{position:fixed;inset:auto 0 0;z-index:25;display:grid;grid-template-columns:1fr 1.3fr 1fr;background:var(--hondo);padding-bottom:env(safe-area-inset-bottom);border-top:1px solid #5d2a32}
-.abajo a{display:flex;align-items:center;justify-content:center;min-height:58px;color:#fff;text-decoration:none;font-weight:500}.abajo .fuerte{background:#efebe7;color:var(--tinta);font-size:1.15rem}
+.abajo{position:fixed;inset:auto 0 0;z-index:25;display:grid;grid-template-columns:1fr 1.3fr 1fr;padding-bottom:env(safe-area-inset-bottom);border-top:1px solid #5d2a32}
+.abajo a{display:flex;align-items:center;justify-content:center;min-height:58px;color:inherit;text-decoration:none;font-weight:500}.abajo .fuerte{background:#efebe7;color:var(--tinta);font-size:1.15rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
